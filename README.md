@@ -58,4 +58,4 @@ If something fails, collect these log files (if generated) and share them with s
 ## Project Links
 
 - Releases: https://github.com/5900112/crypter/releases
-- Repository: https://github.com/5900112/crypter
+- Issues: https://github.com/5900112/crypter/issues
